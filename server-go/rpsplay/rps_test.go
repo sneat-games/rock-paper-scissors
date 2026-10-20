@@ -370,3 +370,15 @@ func TestRenderResult(t *testing.T) {
 		t.Errorf("Loss result text %q does not name the loss", got.Text)
 	}
 }
+
+func TestEdgeCases(t *testing.T) {
+	if got := beatingMove(Move('?')); got != Rock {
+		t.Errorf("beatingMove('?') = %c, want %c", got, Rock)
+	}
+	if got := randomMove(nil); !isLegalMove(got) {
+		t.Errorf("randomMove(nil) = %c, not legal move", got)
+	}
+	if got := glyph(Move('?')); got != "?" {
+		t.Errorf("glyph('?') = %q, want '?'", got)
+	}
+}
