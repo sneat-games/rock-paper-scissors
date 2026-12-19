@@ -1,11 +1,11 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 
 # Feature: Telegram Rock-Paper-Scissors bot (vs AI/Random, running score)
 
-> [SpecScore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/sneat-games/rock-paper-scissors/spec/features/telegram-rps-bot?op=explore) | [Edit](https://specscore.studio/app/github.com/sneat-games/rock-paper-scissors/spec/features/telegram-rps-bot?op=edit) | [Ask question](https://specscore.studio/app/github.com/sneat-games/rock-paper-scissors/spec/features/telegram-rps-bot?op=ask) | [Request change](https://specscore.studio/app/github.com/sneat-games/rock-paper-scissors/spec/features/telegram-rps-bot?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/sneat-games/rock-paper-scissors/spec/features/telegram-rps-bot?op=explore) | [Edit](https://specscore.studio/app/github.com/sneat-games/rock-paper-scissors/spec/features/telegram-rps-bot?op=edit) | [Ask question](https://specscore.studio/app/github.com/sneat-games/rock-paper-scissors/spec/features/telegram-rps-bot?op=ask) | [Request change](https://specscore.studio/app/github.com/sneat-games/rock-paper-scissors/spec/features/telegram-rps-bot?op=request-change) |
 **Status:** Draft
 **Source Ideas:** rps-as-a-sneat-bot-game
 
@@ -20,7 +20,7 @@ server-side storage. This is the second game in SneatBot's `/games` (after
 built to the same pattern: a framework-light play layer (`rpsplay`) driven by any
 Sneat bot.
 
-This document follows the [SpecScore feature specification](https://specscore.md/feature-specification).
+This document follows the [SpecScore feature specification](https://specscore.org/feature-specification).
 
 ## Problem
 
@@ -158,4 +158,4 @@ is at most 64 bytes, with nothing written to any server-side store.
 None at this time.
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*
